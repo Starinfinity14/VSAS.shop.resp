@@ -1,0 +1,1 @@
+# VSAS.shop.resp
